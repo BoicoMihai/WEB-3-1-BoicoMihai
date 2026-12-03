@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidenta elevilor</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-body-tertiary">
+  <main class="container py-4">
+    <h1 class="h2 mb-4">Evidenta elevilor</h1>
+
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h5 mb-3">Date elev</h2>
+        <div id="eroare" class="alert alert-danger d-none" role="alert"></div>
+        <form id="formElev" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="nume" class="form-label">Nume si prenume</label>
+              <input type="text" class="form-control" id="nume" placeholder="Ex: Popescu Ion">
+            </div>
+            <div class="col-md-6">
+              <label for="email" class="form-label">E-mail</label>
+              <input type="email" class="form-control" id="email" placeholder="ion.popescu@exemplu.md">
+            </div>
+            <div class="col-md-6">
+              <label for="varsta" class="form-label">Varsta</label>
+              <input type="number" class="form-control" id="varsta" min="1" placeholder="Ex: 16">
+            </div>
+            <div class="col-md-6">
+              <label for="grupa" class="form-label">Grupa / clasa</label>
+              <input type="text" class="form-control" id="grupa" placeholder="Ex: 10-B">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary mt-3">Adauga elev</button>
+        </form>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="h5 mb-3">Elevi inregistrati</h2>
+      <div id="listaElevi" class="row g-3"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
