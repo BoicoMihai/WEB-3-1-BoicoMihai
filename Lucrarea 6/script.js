@@ -76,9 +76,6 @@ afiseaza();
 
 container.addEventListener("click", (e) => {
   const buton = e.target.closest("button[data-id]");
-  if (!buton) {
-    return;
-  }
   const id = Number(buton.dataset.id);
   elevi = elevi.filter((el) => el.id !== id);
   salveaza();
