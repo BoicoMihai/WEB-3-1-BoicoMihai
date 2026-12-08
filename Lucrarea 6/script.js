@@ -1,3 +1,4 @@
+//Codul e scris de Claude!!!!!!!!
 const CHEIE = "elevi";
 
 const form = document.getElementById("formElev");
