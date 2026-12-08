@@ -1,4 +1,3 @@
-// ===== Variabile de baza =====
 const CHEIE = "elevi";
 
 const form = document.getElementById("formElev");
@@ -7,8 +6,6 @@ const caseta = document.getElementById("eroare");
 
 let elevi = [];
 
-
-// ===== Sarcina 3: Crearea obiectului elev =====
 function creeazaElev(nume, varsta, grupa, email) {
   const elev = {
     id: Date.now(),
@@ -20,10 +17,6 @@ function creeazaElev(nume, varsta, grupa, email) {
   return elev;
 }
 
-
-// ===== Sarcina 4: Afisarea elevilor in carduri =====
-
-// Evita injectarea de HTML din datele introduse
 function escapeHtml(text) {
   const d = document.createElement("div");
   d.textContent = text;
@@ -58,14 +51,10 @@ function afiseaza() {
   });
 }
 
-
-// ===== Sarcina 5: Salvarea datelor in Local Storage =====
 function salveaza() {
   localStorage.setItem(CHEIE, JSON.stringify(elevi));
 }
 
-
-// ===== Sarcina 6: Incarcarea datelor la deschiderea paginii =====
 function incarca() {
   try {
     const salvat = localStorage.getItem(CHEIE);
@@ -85,8 +74,6 @@ function incarca() {
 incarca();
 afiseaza();
 
-
-// ===== Sarcina 7: Stergerea unui elev =====
 container.addEventListener("click", (e) => {
   const buton = e.target.closest("button[data-id]");
   if (!buton) {
@@ -98,8 +85,6 @@ container.addEventListener("click", (e) => {
   afiseaza();
 });
 
-
-// ===== Sarcina 8: Validarea formularului =====
 function arataEroare(mesaj) {
   caseta.textContent = mesaj;
   caseta.classList.remove("d-none");
@@ -125,8 +110,6 @@ function valideaza(nume, varstaText, grupa, email) {
   return null;
 }
 
-
-// ===== Trimiterea formularului (leaga sarcinile 3, 5 si 8) =====
 form.addEventListener("submit", (e) => {
   e.preventDefault();
 
